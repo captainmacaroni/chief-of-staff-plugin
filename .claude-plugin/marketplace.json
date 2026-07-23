@@ -1,0 +1,25 @@
+{
+  "name": "dearborn-labs",
+  "owner": {
+    "name": "Dearborn Labs",
+    "email": "legal-notices@clearcover.com",
+    "url": "https://dearbornlabs.com"
+  },
+  "metadata": {
+    "description": "Plugins by Dearborn Labs — AI for insurance and executive knowledge work.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-chief-of-staff",
+      "displayName": "AI Chief of Staff",
+      "source": "./plugins/ai-chief-of-staff",
+      "description": "A personal Chief of Staff with a built-in learning loop — objective workspaces, earned permissions, drift detection, and a weekly proof-of-learning digest. Your brain lives in your project folder and survives every update.",
+      "version": "3.1.2",
+      "author": { "name": "Dearborn Labs" },
+      "homepage": "https://cos.dearbornlabs.com",
+      "category": "productivity",
+      "keywords": ["chief-of-staff", "executive-assistant", "learning-loop", "productivity", "insurance"]
+    }
+  ]
+}

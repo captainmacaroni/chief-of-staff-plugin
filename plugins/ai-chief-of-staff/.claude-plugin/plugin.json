@@ -1,0 +1,17 @@
+{
+  "name": "ai-chief-of-staff",
+  "version": "3.1.2",
+  "description": "A personal AI Chief of Staff with a built-in learning loop \u2014 objective workspaces, earned permissions, drift detection, and a weekly proof-of-learning digest. Engine ships in the plugin; your brain lives in your project folder and survives every update.",
+  "author": {
+    "name": "Dearborn Labs"
+  },
+  "keywords": [
+    "chief-of-staff",
+    "executive-assistant",
+    "learning-loop",
+    "productivity"
+  ],
+  "displayName": "AI Chief of Staff",
+  "homepage": "https://cos.dearbornlabs.com",
+  "license": "Proprietary \u2014 see LEGAL.md"
+}
