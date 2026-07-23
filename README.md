@@ -7,17 +7,15 @@ Public plugin marketplace for [Dearborn Labs](https://dearbornlabs.com), the tec
 **Claude Cowork (desktop):** Customize → Plugins → Browse plugins → add marketplace by URL:
 
 ```
-dearborn-labs/claude-plugins
+lc-dblabs/chief-of-staff-plugin
 ```
 
 **Claude Code (CLI):**
 
 ```
-/plugin marketplace add dearborn-labs/claude-plugins
+/plugin marketplace add lc-dblabs/chief-of-staff-plugin
 /plugin install ai-chief-of-staff@dearborn-labs
 ```
-
-> Replace `dearborn-labs/claude-plugins` with this repository's actual `owner/repo` if it differs.
 
 ## Plugins
 
